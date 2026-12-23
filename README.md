@@ -1,2 +1,5 @@
-# TourGuide-AI
-基于 Vue 3 + Flask 的 AI 旅行规划与手账生成系统，支持智能行程规划、旅行问答、预算分析和历史行程管理。AI-powered travel planning and journal generation system built with Vue 3 and Flask.
+# Vue 3 + Vite
+
+This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+
+Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
